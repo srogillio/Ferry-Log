@@ -1,0 +1,85 @@
+.logs-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.filter-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.filter-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-section label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.filter-section select,
+.filter-section .date-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  background-color: white;
+  cursor: pointer;
+  min-height: 50px;
+}
+
+.filter-section .date-input {
+  cursor: text;
+}
+
+.filter-section select:focus,
+.filter-section .date-input:focus {
+  outline: 3px solid #0056a9;
+  outline-offset: 2px;
+  border-color: #0056a9;
+}
+
+.clear-date-btn {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #666;
+  transition: background-color 0.2s;
+}
+
+.clear-date-btn:hover {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+@media (min-width: 768px) {
+  .filter-section select,
+  .filter-section .date-input {
+    min-height: 56px;
+    font-size: 1.1rem;
+  }
+}

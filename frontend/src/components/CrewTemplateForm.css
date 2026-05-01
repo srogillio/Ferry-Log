@@ -1,0 +1,60 @@
+.crew-template-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.crew-template-form h2 {
+  margin-top: 0;
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.captain-info {
+  margin: 0 0 1.5rem 0;
+  color: #555;
+  font-size: 1rem;
+}
+
+.template-section {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.cancel-btn {
+  background: #666;
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  min-height: 54px;
+}
+
+.cancel-btn:hover:not(:disabled) {
+  background: #444;
+}
+
+.cancel-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .form-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.signin-prompt {
+  max-width: 480px;
+  margin: 4rem auto;
+  padding: 2rem;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+}
+.signin-prompt h2 { margin-bottom: 0.75rem; }
+.signin-prompt p { margin-bottom: 1.5rem; color: #57606a; }
+.signin-prompt .primary-button {
+  background: #0056a9;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.signin-prompt .primary-button:hover { background: #003e7a; }
+.signout-row {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.5rem 0;
+}
+.signout-row button {
+  background: transparent;
+  border: 1px solid #d0d7de;
+  padding: 0.4rem 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f0f2f5;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+/* Skip link: visually hidden until focused (WCAG 2.4.1) */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  font-weight: 600;
+  z-index: 9999;
+  transition: top 0.2s;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+header {
+  color: #002e69;
+  background: #ffffff;
+  border-bottom: 3px solid #0056a9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.banner-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 1.5rem 1rem;
+}
+
+.banner-logo {
+  height: 80px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.banner-overlay h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.banner-overlay p {
+  font-size: 1.2rem;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .banner-overlay h1 {
+    font-size: 1.8rem;
+  }
+  
+  .banner-overlay p {
+    font-size: 1rem;
+  }
+  
+  .container {
+    padding: 1rem;
+  }
+  
+  .banner-image-container {
+    max-height: 150px;
+  }
+}
+
+/* iPad-specific optimizations */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    max-width: 100%;
+    padding: 2rem 2.5rem;
+  }
+  
+  .banner-overlay h1 {
+    font-size: 2.8rem;
+  }
+  
+  .banner-overlay p {
+    font-size: 1.4rem;
+  }
+}
+
+/* Landscape iPad */
+@media (min-width: 1024px) and (max-width: 1366px) and (orientation: landscape) {
+  .container {
+    padding: 2rem 3rem;
+  }
+}

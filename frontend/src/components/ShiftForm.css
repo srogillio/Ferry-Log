@@ -1,0 +1,395 @@
+.shift-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.shift-form h2 {
+  margin-top: 0;
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.shift-section {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.section-title {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 0.5rem;
+}
+
+.section-hint {
+  margin: -0.5rem 0 1rem 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Role sections */
+.role-section {
+  background: white;
+  padding: 1.25rem;
+  border-radius: 6px;
+  margin-bottom: 1.25rem;
+  border: 1px solid #e0e0e0;
+}
+
+.role-section-title {
+  margin: 0 0 1rem 0;
+  color: #0056a9;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.role-filter-hint {
+  color: #666;
+  font-size: 0.875rem;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #555;
+  font-size: 1.05rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  box-sizing: border-box;
+  -webkit-appearance: none;
+  appearance: none;
+  min-height: 50px;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 3px solid #0056a9;
+  outline-offset: 2px;
+  border-color: #0056a9;
+  box-shadow: none;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Assignment builder */
+.assignment-builder {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.assignment-inputs {
+  display: flex;
+  gap: 1rem;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.assignment-notes-group {
+  min-width: 180px;
+}
+
+.add-assignment-btn {
+  background: #0056a9;
+  color: white;
+  border: none;
+  padding: 0 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 50px;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+  margin-bottom: 1.25rem;
+  flex-shrink: 0;
+}
+
+.add-assignment-btn:hover:not(:disabled) {
+  background: #002e69;
+}
+
+.add-assignment-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* Assignment table */
+.assignment-list {
+  overflow-x: auto;
+  border-radius: 6px;
+}
+
+.assignment-list table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 1rem;
+}
+
+.assignment-list thead {
+  background: #e6eef6;
+}
+
+.assignment-list th {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid #ddd;
+}
+
+.assignment-list td {
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.assignment-list tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.remove-assignment-btn {
+  background: #d90d0d;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background-color 0.2s;
+}
+
+.remove-assignment-btn:hover {
+  background: #a50808;
+}
+
+.no-assignments {
+  color: #888;
+  font-style: italic;
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+}
+
+/* Submit button */
+.submit-btn {
+  background: #0056a9;
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+  min-height: 54px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: #002e69;
+}
+
+.submit-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background: #fde8e8;
+  color: #a50808;
+  border: 1px solid #f5c6c6;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+/* Success message */
+.success-message {
+  background: #e8f5e9;
+  color: #1b5e20;
+  border: 1px solid #a5d6a7;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+/* Locked shift banner */
+.shift-locked-banner {
+  background: #fff8e1;
+  color: #5d4037;
+  border: 1px solid #ffe082;
+  border-left: 4px solid #ffc107;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.25rem;
+  font-size: 0.95rem;
+}
+
+/* Locked field display */
+.locked-value {
+  padding: 1rem;
+  background: #f0f0f0;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  color: #555;
+  font-size: 1.1rem;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.locked-value--multiline {
+  align-items: flex-start;
+  white-space: pre-wrap;
+  min-height: 80px;
+}
+
+/* End-time editor row (input + button side by side) */
+.end-time-editor {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.end-time-editor input {
+  flex: 1;
+  padding: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  box-sizing: border-box;
+  min-height: 50px;
+  font-family: inherit;
+}
+
+.end-time-editor input:focus {
+  outline: 3px solid #0056a9;
+  outline-offset: 2px;
+  border-color: #0056a9;
+}
+
+.update-end-time-btn {
+  background: #0056a9;
+  color: white;
+  border: none;
+  padding: 0 1.25rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 50px;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+}
+
+.update-end-time-btn:hover:not(:disabled) {
+  background: #002e69;
+}
+
+.update-end-time-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* Inline time input in manage-mode crew table */
+.inline-time-input {
+  width: 90px;
+  padding: 0.4rem 0.6rem;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.inline-time-input:focus {
+  outline: 3px solid #0056a9;
+  outline-offset: 2px;
+  border-color: #0056a9;
+}
+
+/* Save button for individual crew end times */
+.save-crew-end-btn {
+  background: #0056a9;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.save-crew-end-btn:hover:not(:disabled) {
+  background: #002e69;
+}
+
+.save-crew-end-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* Template selector */
+.template-selector {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+@media (max-width: 700px) {
+  .form-row {
+    flex-direction: column;
+  }
+
+  .assignment-builder {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .add-assignment-btn {
+    width: 100%;
+  }
+}

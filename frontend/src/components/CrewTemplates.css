@@ -1,0 +1,131 @@
+.crew-templates {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.crew-templates-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.crew-templates-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.create-btn {
+  background: #0056a9;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.create-btn:hover:not(:disabled) {
+  background: #002e69;
+}
+
+.create-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* Template table */
+.template-row:hover {
+  background: #f9f9f9;
+}
+
+.template-name {
+  font-weight: 600;
+  color: #0056a9;
+}
+
+.action-cell {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.edit-btn {
+  background: #0056a9;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background-color 0.2s;
+}
+
+.edit-btn:hover {
+  background: #002e69;
+}
+
+.delete-btn {
+  background: #d90d0d;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background-color 0.2s;
+}
+
+.delete-btn:hover {
+  background: #a50808;
+}
+
+.delete-confirm {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #a50808;
+}
+
+.confirm-yes {
+  background: #d90d0d;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  margin-left: 0.3rem;
+}
+
+.confirm-no {
+  background: #666;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  margin-left: 0.3rem;
+}
+
+/* Expanded members row */
+tr.members-row td {
+  background: #f0f5fb;
+  padding: 1rem 1.5rem;
+}
+
+.expand-btn:focus-visible,
+.edit-btn:focus-visible,
+.delete-btn:focus-visible,
+.confirm-yes:focus-visible,
+.confirm-no:focus-visible,
+.create-btn:focus-visible {
+  outline: 3px solid #0056a9;
+  outline-offset: 2px;
+}

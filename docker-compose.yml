@@ -1,0 +1,55 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${DB_USER:-ferrylog}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-ferrylog}
+      POSTGRES_DB: ${DB_NAME:-ferrylog}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-ferrylog}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+    environment:
+      NODE_ENV: production
+      PORT: 3001
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: ${DB_USER:-ferrylog}
+      DB_PASSWORD: ${DB_PASSWORD:-ferrylog}
+      DB_NAME: ${DB_NAME:-ferrylog}
+      DB_SYNC: "true"
+      SEED_ON_START: "true"
+      AZURE_TENANT_ID: ${AZURE_TENANT_ID}
+      AZURE_API_AUDIENCE: ${AZURE_API_AUDIENCE}
+      ALLOW_ANONYMOUS: ${ALLOW_ANONYMOUS:-false}
+      CORS_ORIGIN: ${CORS_ORIGIN:-http://localhost:8080}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "3001:3001"
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: /api
+        VITE_AZURE_TENANT_ID: ${VITE_AZURE_TENANT_ID}
+        VITE_AZURE_SPA_CLIENT_ID: ${VITE_AZURE_SPA_CLIENT_ID}
+        VITE_AZURE_API_SCOPE: ${VITE_AZURE_API_SCOPE}
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+
+volumes:
+  postgres-data:

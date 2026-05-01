@@ -1,0 +1,235 @@
+.shift-list {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.shift-list h2 {
+  margin-top: 0;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* Filters bar */
+.shift-filters {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1;
+  min-width: 140px;
+}
+
+.filter-group label {
+  font-weight: 600;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.filter-group input,
+.filter-group select {
+  padding: 0.6rem 0.9rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  -webkit-appearance: none;
+  appearance: none;
+  min-height: 44px;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+  outline: 3px solid #0056a9;
+  outline-offset: 2px;
+  border-color: #0056a9;
+  box-shadow: none;
+}
+
+/* Main table */
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+thead {
+  background: #e6eef6;
+}
+
+th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid #ddd;
+}
+
+td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+tbody tr.shift-row:hover {
+  background: #f9f9f9;
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-scheduled {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.status-in-progress {
+  background: #fef9c3;
+  color: #6b3a00;
+}
+
+.status-completed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Expand button */
+.expand-btn {
+  background: #0056a9;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.expand-btn:hover {
+  background: #002e69;
+}
+
+/* Expanded staff row */
+tr.staff-row td {
+  background: #f0f5fb;
+  padding: 1rem 1.5rem;
+}
+
+/* Inner staff table */
+.inner-table {
+  width: auto;
+  min-width: 400px;
+  border-collapse: collapse;
+  margin: 0;
+}
+
+.inner-table thead {
+  background: #cbd8ea;
+}
+
+.inner-table th,
+.inner-table td {
+  padding: 0.5rem 0.9rem;
+  border-bottom: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.inner-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.expanded-section-title {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* Staff/member list replacing nested tables */
+.staff-list {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.staff-item {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.15rem 0.5rem;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+}
+
+.staff-item dt {
+  font-weight: 600;
+  color: #555;
+}
+
+.staff-item dd {
+  margin: 0;
+  color: #333;
+}
+
+/* Expand/focus styles */
+.expand-btn:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Utility */
+.loading-text {
+  color: #6b6b6b;
+  font-style: italic;
+  margin: 0.5rem 0;
+}
+
+.no-data {
+  text-align: center;
+  color: #888;
+  padding: 2rem;
+}
+
+.error-message {
+  background: #fde8e8;
+  color: #a50808;
+  border: 1px solid #f5c6c6;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}

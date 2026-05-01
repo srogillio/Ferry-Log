@@ -1,0 +1,155 @@
+.notes-page {
+  max-width: 900px;
+}
+
+.notes-page h2 {
+  margin-bottom: 0.25rem;
+}
+
+.notes-page-subtitle {
+  color: #555;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.no-shift-message {
+  color: #666;
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+/* ── Add Note section ──────────────────────────────────────────────────────── */
+
+.notes-add-section {
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.notes-add-section h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.notes-add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.notes-form-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.notes-form-row .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.notes-form-row .form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.notes-form-row .form-group select,
+.notes-form-row .form-group textarea {
+  padding: 0.5rem 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+
+.notes-form-row .form-group select:focus,
+.notes-form-row .form-group textarea:focus {
+  outline: 3px solid #0056a9;
+  outline-offset: 2px;
+  border-color: #0056a9;
+}
+
+.notes-text-group {
+  flex: 1;
+}
+
+.notes-text-group textarea {
+  width: 100%;
+  resize: vertical;
+}
+
+.notes-form-row .form-group select::placeholder,
+.notes-form-row .form-group textarea::placeholder {
+  color: #6b6b6b;
+}
+
+/* ── Notes list section ────────────────────────────────────────────────────── */
+
+.notes-list-section h3 {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 0.75rem;
+}
+
+.note-body {
+  max-width: 500px;
+  word-break: break-word;
+}
+
+.note-date {
+  white-space: nowrap;
+  font-size: 0.85rem;
+  color: #646464;
+}
+
+.delete-note-btn {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #9b1c1c;
+  background: #fde8e8;
+  border: 1px solid #f5c6c6;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.delete-note-btn:hover {
+  background: #f5c6c6;
+}
+
+/* ── Note type badges ─────────────────────────────────────────────────────── */
+
+.note-type-badge {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  background-color: #e0e7ef;
+  color: #1a3a5c;
+}
+
+.note-type-breakdown          { background-color: #fde8e8; color: #9b1c1c; }
+.note-type-medical-issue      { background-color: #fff3cd; color: #7d5400; }
+.note-type-vessel-maintenance { background-color: #e0f0ff; color: #004080; }
+.note-type-crew-change        { background-color: #e8f5e9; color: #1b5e20; }
+.note-type-close-out-shift    { background-color: #ede7f6; color: #4a148c; }
+.note-type-delay              { background-color: #fce4ec; color: #880e4f; }
+
+/* ── Responsive ────────────────────────────────────────────────────────────── */
+
+@media (max-width: 700px) {
+  .notes-form-row {
+    flex-direction: column;
+  }
+}
